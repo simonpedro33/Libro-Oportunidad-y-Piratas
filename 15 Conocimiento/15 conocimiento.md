@@ -1,6 +1,5 @@
-# 15
-
-## Conocimiento, Acción, Resultado
+15
+Conocimiento, Acción, Resultado
 
 "Cada vez que usted planea, se arriesga, fracasa, revalúa o hace ajustes, está disponiendo de otra oportunidad para volver a empezar, sólo que en mejores condiciones que la primera vez." John C. Maxwell.
 
