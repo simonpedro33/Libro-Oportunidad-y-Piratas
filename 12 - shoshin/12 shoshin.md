@@ -2,11 +2,14 @@
 
 ## 12 - ANALIZAR CON PENSAMIENTO PIEDRA - (SHOSHIN)
 
- “El razonamiento del día a día, depende de la simulación de eventos en modelos mentales” Johnson laird. 
- Preparación Mental con Shoshin 
+> “El razonamiento del día a día, depende de la simulación de eventos en modelos mentales” Johnson laird.
 
- Iniciamos el primer paso de la metodología preparando la mente para entrar en un estado de Shoshin. 
- Shoshin es un concepto del budismo Zen que significa “mente de principiante”, esto quiere decir iniciar el estudio de un problema sin ideas preconcebidas, con una disposición de apertura, de aprendizaje, como si fuera la primera vez, ya que toda ocasión es nueva. 
+## Preparación Mental con Shoshin 
+
+ Iniciamos el primer paso de la metodología preparando la mente para entrar en un estado de *Shoshin*.
+
+ Shoshin es un concepto del budismo Zen que significa “mente de principiante”, esto quiere decir iniciar el estudio de un problema sin ideas preconcebidas, con una disposición de apertura, de aprendizaje, como si fuera la primera vez, ya que toda ocasión es nueva.
+ 
  Debemos evitar que las experiencias pasadas se interpongan en la vía del continuo aprendizaje. Shoshin es vaciar la tasa de té para que pueda entrar nuevo conocimiento.
 
  ### Shoshin y Pensamiento Piedra
