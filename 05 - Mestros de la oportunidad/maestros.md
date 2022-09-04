@@ -12,7 +12,7 @@ La maestría de la oportunidad es ser los mejores en identificar y capitalizar o
 - Visión Clara: Coup D’oeil.
 - Mushin.
 
-**Presencia de Ánimo  (en inglés Presence of Mind):**
+### Presencia de Ánimo  (en inglés Presence of Mind):
 
  “Es imprescindible dominar los principios del arte de la guerra y aprender a permanecer como un espíritu inmutable incluso cuando estáis en el corazón de la batalla.” Miyamoto Musashi.
 
@@ -23,7 +23,7 @@ La maestría de la oportunidad es ser los mejores en identificar y capitalizar o
 
  Esta demostrado que hacer simulacros mentales de ciertas situaciones nos permite prepararnos para estas. Esto no quiere decir no vivir en el presente, y siempre estar pensando inagotables escenarios, pero si en usar las facultades mentales para la preparación, cuando hay escenarios que estamos activamente y conscientemente buscando producir. Como dice el viejo refrán “Guerra avisada no mata soldado”.
 
-**Visión Clara (Coup D’oeil)**
+#### **Visión Clara (Coup D’oeil)**
 
  Es una habilidad para intuitivamente observar una situación y desarrollar una comprensión casi inmediata de las circunstancias que permitan aprovecharla para un resultado deseado.
 
@@ -37,7 +37,7 @@ La maestría de la oportunidad es ser los mejores en identificar y capitalizar o
 
  “Cuando todo está dicho y hecho, es el coup d'œil del comandante, su capacidad de ver las cosas, simplemente, para identificar todo el negocio de la guerra por completo de sí mismo, que es la esencia de una buena dirección. Sólo si la mente funciona de esta manera integral puede alcanzar la libertad que necesita para dominar los acontecimientos y no ser dominados por ellos.” Clausewitz, Carl von. Acción sin mente (Mushin)
 
- **Mushin**
+### **Mushin**
 
  El Mushin (del japonés mente sin mente), y del chino Wuxin, es un término de las artes marciales que se refiere a un estado mental donde acallar los pensamientos, silenciar la mente, y el dominio de las emociones permite una acción fluida. De la palabra mu- que significa negación, y -shin que significa mente, alma o corazón. La frase completa que da origen a esta palabra es mushin no shin, que significa “la mente sin mente”.
 
